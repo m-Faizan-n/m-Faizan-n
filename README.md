@@ -1,10 +1,10 @@
-## Hi there 👋
+**Hi there 👋** 
+My name is Muhammad Faizan Nawazish and I recently completed my graduation in Computer Science from Government College University Faisalabad. I worked for an e-commerce firm named DTS Solutions for about 2 and a half years alongside my studies.
 
-<!--
-**m-Faizan-n/m-Faizan-n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- ❓ Introduction: My Name is Muhammad Faizan Nawazish and recently complete my Graduation in Computer science from Government College University Faisalabad. I had worked for e-commerce firm named DTS Solutions for about 2 and half years along with my studies.
-- 🔭 I’m currently working on different projects and still in learning phase...
-- 🌱 I’m currently learning fundamenetals of python....
-- 💬 Ask me about anything i want to help everyone and do my best...
-- 📫 How to reach me: Connect with me at LinkedIn : linkedin.com/in/muhammad-faizan-nawazish...
--->
+🔭 I’m currently working on different projects and still in a learning phase.
+
+🌱 I’m currently learning the fundamentals of Python.
+
+💬 Ask me about anything! I want to help everyone and will do my best.
+
+📫 How to reach me: Connect with me on LinkedIn.
