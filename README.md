@@ -64,6 +64,5 @@ I'm a **Salesforce & SFCC Engineer** with **1.5 years of hands-on experience** b
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=m-Faizan-n&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-Faizan-n&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
 </p>
